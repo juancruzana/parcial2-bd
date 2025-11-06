@@ -35,3 +35,7 @@ router.delete(
 );
 
 module.exports = router;
+
+// getCategoria
+// getById
+// getProductosByCategoria

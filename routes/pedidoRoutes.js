@@ -11,6 +11,16 @@ router.post(
     pedidoController.crearPedido
 );
 
+// Ruta Protegida: Listar pedidos de un usuario (Dueño o Admin)
+// Nota: La verificación de Dueño/Admin se hace dentro del controlador 'getPedidosUsuario'
+router.get(
+    '/user/:userId', 
+    protegerRuta, 
+    pedidoController.getPedidosUsuario
+);
+
+// cancelarPedido
+
 // Rutas de Administración (Requieren Rol 'administrador')
 router.get(
     '/stats', 
@@ -26,13 +36,8 @@ router.patch(
     pedidoController.cambiarEstado
 );
 
-// Ruta Protegida: Listar pedidos de un usuario (Dueño o Admin)
-// Nota: La verificación de Dueño/Admin se hace dentro del controlador 'getPedidosUsuario'
-router.get(
-    '/user/:userId', 
-    protegerRuta, 
-    pedidoController.getPedidosUsuario
-);
+// getPedidoByID
+// actualizarEstado
 
 
 module.exports = router;

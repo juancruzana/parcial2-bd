@@ -5,7 +5,7 @@ const { protegerRuta, restringirA } = require('../middleware/authMiddleware');
 const router = express.Router();
 
 // Rutas Públicas (Cualquiera puede leer)
-router.get('/', productoController.listarProductos);
+router.get('/', productoController.listarProductos); //getProductos
 
 // Rutas Protegidas (Requieren Token, Cliente o Admin)
 router.patch('/:id/stock', protegerRuta, productoController.actualizarStock); 
@@ -34,3 +34,6 @@ router.delete(
 );
 
 module.exports = router;
+
+// filtrarProductos
+// getProductosById

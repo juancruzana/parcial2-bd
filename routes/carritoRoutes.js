@@ -20,3 +20,8 @@ router.delete('/:productoId', carritoController.eliminarItem);
 router.delete('/vaciar', carritoController.vaciarCarrito);
 
 module.exports = router;
+
+
+// actualizar item
+// calcTotal
+// getMiCarrito
